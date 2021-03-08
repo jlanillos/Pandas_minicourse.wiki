@@ -3,10 +3,10 @@
 We are going to be using iPython, a "notebook" where we can type and run Python code. In order to run iPython, we will need to install it through something called "miniconda". Continue to the following steps (they are easy, I promise):
 
 1. Go to https://docs.conda.io/en/latest/miniconda.html
-2. Click on the miniconda version which suits you PC (x32 or x64, they are usually x64) for Python 3.8 [Figure 1]
+2. Click on the miniconda version which suits you PC (x32 or x64, they are usually x64) for Python 3.8
 3. After download has finished, locate the file and execute it
-4. Follow the instructions to finish the installation (make sure you choose "only me" version) [Figure 2]
-5. You are ready to open a "Conda terminal". Search in your Desktop "miniconda" and click on ""XXX" [Figure 3]
+4. Follow the instructions to finish the installation (make sure you choose "only me" version
+5. You are ready to open a "Conda terminal". Search in your Desktop "miniconda" and click on ""Anaconda Prompt" or "Miniconda Prompt"
 6. A prompt (black terminal) will be displayed. It's where you are going to work. 
 7. Let's install iPython by copying and executing the following lines in the terminal (execute them one by one, i.e., copy one line, paste it in the terminal (ctrl+C) and press Enter (the text after the symbol '#' are comments from me to clarify certain things. But no worries, you can just copy and paste (ctrl+Shift+V) the whole line in the terminal) 
 
@@ -27,5 +27,9 @@ If you see the ipython screen, try to import pandas [Figure 4]:
 `import pandas as pd # pd is a "pandas" for short from now on. You can call it whatever you like it, although we will use this nickname during this workshop`
 
 Download some files we will be using during the course: [Drive - Pandas minicourse](https://drive.google.com/drive/folders/1luAZrsdESz_r6Xi3iy9eyhiTxzg5x9LM?usp=sharing) 
+
+If you had any questions regarding dowloading and installing Miniconda, send me an email or follow this page, which also describes very well how to do it: 
+
+[katiekodes.com/setup-python-windows-miniconda](https://katiekodes.com/setup-python-windows-miniconda/)
 
 **SEE YOU SOON!**
