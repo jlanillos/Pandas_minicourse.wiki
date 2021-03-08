@@ -10,11 +10,11 @@ We are going to be using iPython, a "notebook" where we can type and run Python 
 6. A prompt (black terminal) will be displayed. It's where you are going to work. 
 7. Let's install iPython by copying and executing the following lines in the terminal (execute them one by one, i.e., copy one line, paste it in the terminal (ctrl+C) and press Enter (the text after the symbol '#' are comments from me to clarify certain things. But no worries, you can just copy and paste (ctrl+Shift+V) the whole line in the terminal) 
 
-`pip install ipython # type "yes" or "y" and press Enter if it is required, otherwise, just wait for the installation to end
-conda update conda # Not essential, but it's a quality checkpoint
-pip install pandas # Exactly, you are now installing the Pandas library!! 
-pip install matplotlib # This library will help up to display plots
-pip install scikit-learn # This library will help us to perform advanced maths operations`
+`pip install ipython # type "yes" or "y" and press Enter if it is required, otherwise, just wait for the installation to end`
+`conda update conda # Not essential, but it's a quality checkpoint`
+`pip install pandas # Exactly, you are now installing the Pandas library!!`
+`pip install matplotlib # This library will help up to display plots`
+`pip install scikit-learn # This library will help us to perform advanced maths operations`
 
 You are ready to execute "ipython" in your terminal. Preparatory homework: 
 
