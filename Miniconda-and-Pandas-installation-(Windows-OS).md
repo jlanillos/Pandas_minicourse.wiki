@@ -42,4 +42,4 @@ If you had any questions regarding dowloading and installing Miniconda, send me 
 [katiekodes.com/setup-python-windows-miniconda](https://katiekodes.com/setup-python-windows-miniconda/)
 
 
-**SEE YOU SOON to play with: ** [this Python code!](https://github.com/jlanillos/Pandas_minicourse/blob/main/PAM50xplore.py)
+**SEE YOU SOON to play with:** [this Python code!](https://github.com/jlanillos/Pandas_minicourse/blob/main/PAM50xplore.py)
